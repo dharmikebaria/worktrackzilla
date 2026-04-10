@@ -1,0 +1,16 @@
+{
+  "name": "worktrackzilla-agent",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "electron .",
+    "typecheck": "node -c src/main.js && node -c src/preload.js && node -c src/renderer.js"
+  },
+  "dependencies": {
+    "electron": "^31.3.1",
+    "screenshot-desktop": "^1.15.0",
+    "active-win": "^8.0.2"
+  },
+  "devDependencies": {}
+}
